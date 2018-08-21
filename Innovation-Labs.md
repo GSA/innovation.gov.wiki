@@ -8,9 +8,11 @@ These labs or centers is widely seen as the central resource for their Departmen
 * ARPA
 * ARPA-e
 * Central Intelligence Agency
-Department of Census
+
+### Department of Census
 * Department Headquarters, Center for Applied Technology 
-Department of Defense
+
+### Department of Defense
 * Defense Business Board
 * Defense Innovation Board
 * Defense Innovation User Experimental (DIUx)
@@ -19,38 +21,43 @@ Department of Defense
 * National Defense University
 * Naval Surface Warfare Center, Carderock Division
 * US Coast Guard
-Department of Education
-Department of Health and Human Services IDEA Lab
+
+### Department of Education
+### Department of Health and Human Services 
+* IDEA Lab
 * Department Headquarters
 * U.S. Food and Drug Administration 
-Department of Interior
+
+### Department of Interior
 * National Park Service
-Department of Justice
-* Department Headquarters
+
+### Department of Justice
 * Federal Bureau of Investigation Innovation Lab
-Department of Labor
-Department of Transportation
+
+### Department of Transportation
 * Department Headquarters
-Department of the Treasury
-* Internal Revenue Service?? 
-Department of State 
-Department of Veterans Affairs
+
+### Department of the Treasury
+* Internal Revenue Service Product Team
+
+Department of State (Note: This needs to be updated)
+### Department of Veterans Affairs
 * Veterans' Affairs Center for Innovation
+
 Environmental Protection Agency
 Export/Import Bank
-General Services Administration
+### General Services Administration
 * Innovation Portfolio, Office of Products and Programs
 * 18F
-Housing and Urban Development's Innovation Lab
-NASA, Kennedy Space Center's Swampworks
+* Presidential Innovation Fellows Program
+### Housing and Urban Development's Innovation Lab
+### NASA, Kennedy Space Center's Swampworks
+
 National Security Agency "Incubation Cell"
 iARPA
 Office of Personnel Management Lab@OPM
-Small Business Administration
 United States Agency for International Development, Global Development Lab
-United States Digital Service 
-U.S. Geological Survey
-U.S. Postal Service
+Office of the Chief Information Officer: United States Digital Service 
 
 ## Legislative Branch
 
