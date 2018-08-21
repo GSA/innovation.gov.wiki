@@ -44,25 +44,30 @@ Department of State (Note: This needs to be updated)
 ### Department of Veterans Affairs
 * Veterans' Affairs Center for Innovation
 
-Environmental Protection Agency
-Export/Import Bank
 ### General Services Administration
 * Innovation Portfolio, Office of Products and Programs
 * 18F
 * Presidential Innovation Fellows Program
-### Housing and Urban Development's Innovation Lab
-### NASA, Kennedy Space Center's Swampworks
 
-National Security Agency "Incubation Cell"
+### Housing and Urban Development's 
+* Innovation Lab
+### NASA
+* Kennedy Space Center's Swampworks
+
+### National Security Agency 
+* "Incubation Cell"
 iARPA
-Office of Personnel Management Lab@OPM
-United States Agency for International Development, Global Development Lab
-Office of the Chief Information Officer: United States Digital Service 
+### Office of Personnel Management 
+* Lab@OPM
+### United States Agency for International Development
+* Global Development Lab
+
+### Office of the Chief Information Officer
+* United States Digital Service 
 
 ## Legislative Branch
 
 ## Judicial Branch
-
 
 # Innovation/Innovative Programs
 National Science Foundation, I-Corps
